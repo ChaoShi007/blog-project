@@ -1,0 +1,86 @@
+<h2>技术方案对比</h2>
+<p class="subtitle">选择最适合你的 Markdown 博客构建方式</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Next.js App Router + Velite (Recommended)</h3>
+      <p><strong>内容层：</strong>Velite — 新一代内容构建工具，Zod schema 验证，类型安全</p>
+      <p><strong>样式：</strong>Tailwind CSS</p>
+      <p><strong>Markdown：</strong>remark + rehype 插件链（代码高亮、目录生成等）</p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>优势</h4>
+          <ul>
+            <li>类型安全 — Markdown frontmatter 自动推导 TypeScript 类型</li>
+            <li>活跃维护 — 持续更新，社区增长中</li>
+            <li>构建速度快 — 增量编译</li>
+            <li>配置简洁 — 一个 velite.config.ts 搞定</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>劣势</h4>
+          <ul>
+            <li>社区相对较小 — 遇到问题参考资源少</li>
+            <li>生态较新 — 插件不如 remark 丰富</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Next.js App Router + 手动 Markdown 管线</h3>
+      <p><strong>内容层：</strong>gray-matter 解析 frontmatter + remark/rehype 处理内容</p>
+      <p><strong>样式：</strong>Tailwind CSS</p>
+      <p><strong>Markdown：</strong>remark-gfm, rehype-highlight, rehype-slug 等</p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>优势</h4>
+          <ul>
+            <li>完全自主 — 不依赖第三方内容层，掌控每一行代码</li>
+            <li>生态成熟 — remark/rehype 插件极其丰富</li>
+            <li>无额外依赖 — 减少潜在维护风险</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>劣势</h4>
+          <ul>
+            <li>样板代码多 — 需要自己写文件读取、解析、类型推导</li>
+            <li>类型需手写 — frontmatter 接口需要手动定义和维护</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Next.js App Router + Contentlayer</h3>
+      <p><strong>内容层：</strong>Contentlayer — 曾经最流行的 Markdown 内容层方案</p>
+      <p><strong>样式：</strong>Tailwind CSS</p>
+      <p><strong>Markdown：</strong>内置 remark/rehype 管线</p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>优势</h4>
+          <ul>
+            <li>教程最多 — 网上有大量参考项目和文章</li>
+            <li>API 成熟 — 定义文档类型、查询内容都很直观</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>劣势</h4>
+          <ul>
+            <li>已停止维护 — 原作者不再更新，社区 fork 版本稳定性存疑</li>
+            <li>兼容性风险 — 新版 Next.js 可能出现兼容问题</li>
+            <li>依赖链复杂 — 底层依赖较多</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

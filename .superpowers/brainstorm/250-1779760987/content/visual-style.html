@@ -1,0 +1,101 @@
+<h2>科技暗黑风格 — 布局方案</h2>
+<p class="subtitle">深色背景 + 精致边框 + 微妙发光效果，类似 Vercel/Linear 风格</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#0a0a0a;color:#e5e5e5;padding:20px;font-family:monospace;border-radius:8px;border:1px solid #222;">
+        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222;padding-bottom:12px;margin-bottom:16px;">
+          <span style="font-weight:bold;font-size:16px;color:#fff;">⚡ MyTechBlog</span>
+          <span style="color:#666;font-size:12px;">Home · Tags · Search · About</span>
+        </div>
+        <div style="margin-bottom:16px;">
+          <div style="color:#888;font-size:11px;">2026-05-26</div>
+          <div style="color:#fff;font-size:14px;font-weight:600;margin:4px 0;">用 Next.js 构建高性能博客</div>
+          <div style="color:#999;font-size:12px;">探索 App Router 的静态生成能力...</div>
+          <div style="margin-top:8px;">
+            <span style="background:#1a1a2e;color:#7c7cff;font-size:10px;padding:2px 8px;border-radius:10px;border:1px solid #333;">nextjs</span>
+            <span style="background:#1a1a2e;color:#7c7cff;font-size:10px;padding:2px 8px;border-radius:10px;border:1px solid #333;">react</span>
+          </div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <div style="color:#888;font-size:11px;">2026-05-20</div>
+          <div style="color:#fff;font-size:14px;font-weight:600;margin:4px 0;">TypeScript 类型体操入门</div>
+          <div style="color:#999;font-size:12px;">从基础到高级的类型推导技巧...</div>
+          <div style="margin-top:8px;">
+            <span style="background:#1a1a2e;color:#7c7cff;font-size:10px;padding:2px 8px;border-radius:10px;border:1px solid #333;">typescript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. 列表式布局</h3>
+      <p>紧凑的纵向列表，信息密度高，适合文章较多的博客。每篇文章一行，展示标题、日期、摘要、标签。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#0a0a0a;color:#e5e5e5;padding:20px;font-family:monospace;border-radius:8px;border:1px solid #222;">
+        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222;padding-bottom:12px;margin-bottom:16px;">
+          <span style="font-weight:bold;font-size:16px;color:#fff;">⚡ MyTechBlog</span>
+          <span style="color:#666;font-size:12px;">Home · Tags · Search · About</span>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+          <div style="border:1px solid #222;border-radius:8px;padding:14px;background:#111;">
+            <div style="width:100%;height:60px;background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:4px;margin-bottom:10px;"></div>
+            <div style="color:#888;font-size:10px;">2026-05-26</div>
+            <div style="color:#fff;font-size:13px;font-weight:600;margin:4px 0;">用 Next.js 构建高性能博客</div>
+            <div style="color:#999;font-size:11px;">探索 App Router 的静态生成...</div>
+            <div style="margin-top:6px;">
+              <span style="background:#1a1a2e;color:#7c7cff;font-size:9px;padding:1px 6px;border-radius:8px;border:1px solid #333;">nextjs</span>
+            </div>
+          </div>
+          <div style="border:1px solid #222;border-radius:8px;padding:14px;background:#111;">
+            <div style="width:100%;height:60px;background:linear-gradient(135deg,#16213e,#0f3460);border-radius:4px;margin-bottom:10px;"></div>
+            <div style="color:#888;font-size:10px;">2026-05-20</div>
+            <div style="color:#fff;font-size:13px;font-weight:600;margin:4px 0;">TypeScript 类型体操入门</div>
+            <div style="color:#999;font-size:11px;">从基础到高级的类型推导...</div>
+            <div style="margin-top:6px;">
+              <span style="background:#1a1a2e;color:#7c7cff;font-size:9px;padding:1px 6px;border-radius:8px;border:1px solid #333;">typescript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. 卡片网格布局</h3>
+      <p>两列卡片网格，视觉丰富，适合展示封面图。每张卡片含封面、标题、摘要、标签，更有设计感。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <h3>配色方案（两种布局通用）</h3>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+    <div style="text-align:center;">
+      <div style="width:48px;height:48px;background:#0a0a0a;border:1px solid #333;border-radius:8px;"></div>
+      <div style="font-size:11px;color:#888;margin-top:4px;">背景</div>
+    </div>
+    <div style="text-align:center;">
+      <div style="width:48px;height:48px;background:#111;border:1px solid #333;border-radius:8px;"></div>
+      <div style="font-size:11px;color:#888;margin-top:4px;">卡片</div>
+    </div>
+    <div style="text-align:center;">
+      <div style="width:48px;height:48px;background:#7c7cff;border-radius:8px;"></div>
+      <div style="font-size:11px;color:#888;margin-top:4px;">强调色</div>
+    </div>
+    <div style="text-align:center;">
+      <div style="width:48px;height:48px;background:#222;border-radius:8px;"></div>
+      <div style="font-size:11px;color:#888;margin-top:4px;">边框</div>
+    </div>
+    <div style="text-align:center;">
+      <div style="width:48px;height:48px;background:#e5e5e5;border-radius:8px;"></div>
+      <div style="font-size:11px;color:#888;margin-top:4px;">主文字</div>
+    </div>
+    <div style="text-align:center;">
+      <div style="width:48px;height:48px;background:#888;border-radius:8px;"></div>
+      <div style="font-size:11px;color:#888;margin-top:4px;">副文字</div>
+    </div>
+  </div>
+</div>

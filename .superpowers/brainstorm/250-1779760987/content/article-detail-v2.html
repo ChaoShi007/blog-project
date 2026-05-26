@@ -1,0 +1,52 @@
+<h2>文章详情页 — 优化目录排版</h2>
+<p class="subtitle">调整目录字体、间距和层级视觉</p>
+
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">Before（优化前）</div>
+    <div style="background:#0a0a0a;color:#e5e5e5;padding:16px;font-family:monospace;border-radius:6px;border:1px solid #222;font-size:12px;">
+      <div style="width:140px;border-right:1px solid #222;padding-right:12px;">
+        <div style="color:#888;font-size:10px;text-transform:uppercase;margin-bottom:8px;">目录</div>
+        <div style="color:#7c7cff;font-size:11px;margin-bottom:4px;">▶ 什么是 SSG</div>
+        <div style="color:#999;font-size:11px;margin-bottom:4px;">　配置方法</div>
+        <div style="color:#999;font-size:11px;margin-bottom:4px;">　性能对比</div>
+        <div style="color:#999;font-size:11px;margin-bottom:4px;">　实际部署</div>
+        <div style="color:#999;font-size:11px;">　总结</div>
+      </div>
+    </div>
+  </div>
+  <div class="mockup">
+    <div class="mockup-header">After（优化后）</div>
+    <div style="background:#0a0a0a;color:#e5e5e5;padding:16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;border-radius:6px;border:1px solid #222;font-size:13px;">
+      <div style="width:180px;border-right:1px solid #222;padding-right:16px;">
+        <div style="color:#666;font-size:11px;font-weight:600;letter-spacing:0.5px;text-transform:uppercase;margin-bottom:14px;">目录</div>
+        <div style="margin-bottom:10px;padding-left:0;">
+          <div style="color:#7c7cff;font-size:13px;font-weight:500;line-height:1.5;border-left:2px solid #7c7cff;padding-left:10px;">什么是 SSG</div>
+        </div>
+        <div style="margin-bottom:10px;padding-left:0;">
+          <div style="color:#888;font-size:13px;font-weight:400;line-height:1.5;border-left:2px solid transparent;padding-left:10px;">配置方法</div>
+        </div>
+        <div style="margin-bottom:10px;padding-left:0;">
+          <div style="color:#888;font-size:13px;font-weight:400;line-height:1.5;border-left:2px solid transparent;padding-left:10px;">性能对比</div>
+        </div>
+        <div style="margin-bottom:10px;padding-left:0;">
+          <div style="color:#888;font-size:13px;font-weight:400;line-height:1.5;border-left:2px solid transparent;padding-left:10px;">实际部署</div>
+        </div>
+        <div style="padding-left:0;">
+          <div style="color:#888;font-size:13px;font-weight:400;line-height:1.5;border-left:2px solid transparent;padding-left:10px;">总结</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:16px;">
+  <h3>优化要点</h3>
+  <ul>
+    <li><strong>字体：</strong>monospace → 系统无衬线字体，阅读更舒适</li>
+    <li><strong>字号：</strong>11px → 13px，行高 1.5，不再拥挤</li>
+    <li><strong>间距：</strong>条目间距从 4px 增加到 10px，呼吸感更好</li>
+    <li><strong>层级指示：</strong>左侧竖线标记当前章节（紫色高亮），替代 ▶ 符号</li>
+    <li><strong>宽度：</strong>目录区域从 140px 扩展到 180px</li>
+  </ul>
+</div>
