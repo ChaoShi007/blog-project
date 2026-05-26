@@ -39,3 +39,6 @@ next-env.d.ts
 # github cli
 gh.zip
 gh_portable/
+
+# claude code local settings
+.claude/
