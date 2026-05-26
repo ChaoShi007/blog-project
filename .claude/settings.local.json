@@ -19,7 +19,23 @@
       "Bash(npm ls *)",
       "Bash(node -e \"const v = require\\('velite'\\); console.log\\(typeof v.s.slug\\)\")",
       "Bash(node -e \"const v = require\\('velite'\\); console.log\\('slug:', typeof v.s.slug, 'isodate:', typeof v.s.isodate, 'markdown:', typeof v.s.markdown\\)\")",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(node -e \"try { require.resolve\\('lucide-react'\\); console.log\\('lucide-react found'\\); } catch\\(e\\) { console.log\\('lucide-react not found'\\); }\")",
+      "Bash(git restore *)",
+      "Bash(gh auth *)",
+      "Bash(winget install *)",
+      "Bash(cmd.exe *)",
+      "Bash(powershell.exe *)",
+      "Bash(D:/blog-project/gh_portable/bin/gh.exe *)",
+      "Bash(claude config *)",
+      "Bash(git config *)",
+      "Bash(export HTTPS_PROXY=http://127.0.0.1:7890)",
+      "Bash(export HTTP_PROXY=http://127.0.0.1:7890)",
+      "Bash(gh *)",
+      "Bash(~/scoop/shims/scoop install *)",
+      "Bash(~/scoop/shims/gh *)",
+      "Bash(ping *)",
+      "Bash(git remote *)"
     ]
   }
 }
