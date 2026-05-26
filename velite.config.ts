@@ -27,7 +27,6 @@ export default defineConfig({
         })
         .transform((data) => ({
           ...data,
-          slug: data.slug,
           url: `/posts/${data.slug}`,
           readingTime: Math.ceil(data.content.split(/\s+/).length / 200),
         })),
