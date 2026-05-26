@@ -18,7 +18,8 @@
       "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\('velite:', p.dependencies?.velite || p.devDependencies?.velite\\); console.log\\('rehype-pretty-code:', p.dependencies?.['rehype-pretty-code'] || p.devDependencies?.['rehype-pretty-code']\\);\")",
       "Bash(npm ls *)",
       "Bash(node -e \"const v = require\\('velite'\\); console.log\\(typeof v.s.slug\\)\")",
-      "Bash(node -e \"const v = require\\('velite'\\); console.log\\('slug:', typeof v.s.slug, 'isodate:', typeof v.s.isodate, 'markdown:', typeof v.s.markdown\\)\")"
+      "Bash(node -e \"const v = require\\('velite'\\); console.log\\('slug:', typeof v.s.slug, 'isodate:', typeof v.s.isodate, 'markdown:', typeof v.s.markdown\\)\")",
+      "Bash(npm run *)"
     ]
   }
 }
