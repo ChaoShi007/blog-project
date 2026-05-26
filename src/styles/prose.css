@@ -1,0 +1,72 @@
+.prose h2 {
+  @apply text-2xl font-bold text-text-primary mt-12 mb-4 scroll-mt-20;
+}
+
+.prose h3 {
+  @apply text-xl font-semibold text-text-primary mt-8 mb-3 scroll-mt-20;
+}
+
+.prose p {
+  @apply text-text-primary leading-relaxed mb-6;
+}
+
+.prose a {
+  @apply text-accent underline underline-offset-4 hover:text-accent-hover transition-colors;
+}
+
+.prose strong {
+  @apply font-semibold text-text-primary;
+}
+
+.prose em {
+  @apply italic text-text-secondary;
+}
+
+.prose ul {
+  @apply list-disc pl-5 mb-6 text-text-secondary;
+}
+
+.prose ol {
+  @apply list-decimal pl-5 mb-6 text-text-secondary;
+}
+
+.prose li {
+  @apply mb-2;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-accent pl-4 italic text-text-secondary my-6;
+}
+
+.prose hr {
+  @apply border-border my-8;
+}
+
+.prose img {
+  @apply w-full rounded-code my-8;
+}
+
+.prose pre {
+  @apply bg-surface border border-border rounded-code p-4 overflow-x-auto my-6;
+}
+
+.prose code {
+  @apply font-mono text-sm;
+}
+
+.prose :not(pre) > code {
+  @apply bg-surface-elevated px-1.5 py-0.5 rounded border border-border;
+}
+
+/* rehype-pretty-code styles */
+.prose [data-rehype-pretty-code-figure] {
+  @apply my-6;
+}
+
+.prose [data-rehype-pretty-code-figure] pre {
+  @apply bg-surface border border-border rounded-code p-4 overflow-x-auto;
+}
+
+.prose [data-rehype-pretty-code-figure] [data-highlighted-line] {
+  @apply bg-white/5 -mx-4 px-4 border-l-2 border-accent;
+}
